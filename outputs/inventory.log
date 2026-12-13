@@ -1,0 +1,25 @@
+term_hits treasury: 0
+term_hits veto: 160
+term_hits amendment: 1324
+term_hits quorum: 472
+term_hits destroyXRP: 18
+term_hits majority: 262
+anchor amendment_threshold_postfix: include/xrpl/protocol/SystemParameters.h:85
+anchor amendment_threshold_prefix: include/xrpl/protocol/SystemParameters.h:83
+anchor amendment_majority_time: include/xrpl/protocol/SystemParameters.h:88
+anchor compute_threshold: src/xrpld/app/misc/detail/AmendmentTable.cpp:326
+anchor passes_strict: src/xrpld/app/misc/detail/AmendmentTable.cpp:376
+anchor passes_prefix: src/xrpld/app/misc/detail/AmendmentTable.cpp:374
+anchor enable_oneway: src/xrpld/app/misc/detail/AmendmentTable.cpp:770
+anchor got_majority: src/xrpld/app/misc/detail/AmendmentTable.cpp:908
+anchor lost_majority: src/xrpld/app/misc/detail/AmendmentTable.cpp:914
+anchor veto_persist: src/xrpld/app/misc/detail/AmendmentTable.cpp:736
+anchor calculate_quorum: src/xrpld/app/misc/detail/ValidatorList.cpp:1845
+anchor quorum_formula: src/xrpld/app/misc/detail/ValidatorList.cpp:1934
+anchor quorum_mainnet_note: src/xrpld/app/misc/detail/ValidatorList.cpp:1900
+anchor quorum_cli_override: src/xrpld/app/misc/detail/ValidatorList.cpp:1853
+anchor pay_fee: src/xrpld/app/tx/detail/Transactor.cpp:445
+anchor fee_destroy_call: src/xrpld/app/tx/detail/Transactor.cpp:1420
+anchor fee_destroy_accum: src/libxrpl/ledger/ApplyStateTable.cpp:548
+anchors_found: 17/17
+inventory_verdict: OK

@@ -1,0 +1,208 @@
+amendment n=1 threshold=1 min_pass=1 min_pct=100.00 prefix_min=1
+PASS amendment.boundary.n1 min_pass=1
+amendment n=2 threshold=1 min_pass=2 min_pct=100.00 prefix_min=1
+PASS amendment.boundary.n2 min_pass=2
+PASS amendment.threshold-itself-fails.n2 votes=1 strict-greater
+amendment n=3 threshold=2 min_pass=3 min_pct=100.00 prefix_min=2
+PASS amendment.boundary.n3 min_pass=3
+PASS amendment.threshold-itself-fails.n3 votes=2 strict-greater
+amendment n=5 threshold=3 min_pass=4 min_pct=80.00 prefix_min=3
+PASS amendment.boundary.n5 min_pass=4
+PASS amendment.threshold-itself-fails.n5 votes=3 strict-greater
+amendment n=10 threshold=6 min_pass=7 min_pct=70.00 prefix_min=7
+PASS amendment.boundary.n10 min_pass=7
+PASS amendment.threshold-itself-fails.n10 votes=6 strict-greater
+amendment n=15 threshold=10 min_pass=11 min_pct=73.33 prefix_min=11
+PASS amendment.boundary.n15 min_pass=11
+PASS amendment.threshold-itself-fails.n15 votes=10 strict-greater
+amendment n=21 threshold=14 min_pass=15 min_pct=71.43 prefix_min=16
+PASS amendment.boundary.n21 min_pass=15
+PASS amendment.threshold-itself-fails.n21 votes=14 strict-greater
+amendment n=30 threshold=20 min_pass=21 min_pct=70.00 prefix_min=23
+PASS amendment.boundary.n30 min_pass=21
+PASS amendment.threshold-itself-fails.n30 votes=20 strict-greater
+amendment n=50 threshold=33 min_pass=34 min_pct=68.00 prefix_min=39
+PASS amendment.boundary.n50 min_pass=34
+PASS amendment.threshold-itself-fails.n50 votes=33 strict-greater
+amendment n=67 threshold=44 min_pass=45 min_pct=67.16 prefix_min=53
+PASS amendment.boundary.n67 min_pass=45
+PASS amendment.threshold-itself-fails.n67 votes=44 strict-greater
+amendment n=100 threshold=67 min_pass=68 min_pct=68.00 prefix_min=79
+PASS amendment.boundary.n100 min_pass=68
+PASS amendment.threshold-itself-fails.n100 votes=67 strict-greater
+amendment n=150 threshold=100 min_pass=101 min_pct=67.33 prefix_min=119
+PASS amendment.boundary.n150 min_pass=101
+PASS amendment.threshold-itself-fails.n150 votes=100 strict-greater
+amendment n=200 threshold=134 min_pass=135 min_pct=67.50 prefix_min=159
+PASS amendment.boundary.n200 min_pass=135
+PASS amendment.threshold-itself-fails.n200 votes=134 strict-greater
+amendment n=256 threshold=171 min_pass=172 min_pct=67.19 prefix_min=204
+PASS amendment.boundary.n256 min_pass=172
+PASS amendment.threshold-itself-fails.n256 votes=171 strict-greater
+amendment n=1000 threshold=670 min_pass=671 min_pct=67.10 prefix_min=796
+PASS amendment.boundary.n1000 min_pass=671
+PASS amendment.threshold-itself-fails.n1000 votes=670 strict-greater
+PASS amendment.n1-exception
+PASS amendment.n0-no-pass threshold=max(1,0)=1
+PASS amendment.votes-above-n-invalid-model
+amendment unanimity_required_n_2_to_30: [2, 3]
+PASS amendment.small-n-unanimity-exists n=[2, 3]
+PASS amendment.postfix-below-prefix-100 post=68 pre=79 of 100
+quorum unl=1 effective=1 quorum=1 pct=100.00
+PASS quorum.table.n1
+quorum unl=2 effective=2 quorum=2 pct=100.00
+PASS quorum.table.n2
+quorum unl=3 effective=3 quorum=3 pct=100.00
+PASS quorum.table.n3
+PASS quorum.table.n4
+quorum unl=5 effective=5 quorum=4 pct=80.00
+PASS quorum.table.n5
+PASS quorum.table.n6
+PASS quorum.table.n7
+PASS quorum.table.n8
+PASS quorum.table.n9
+quorum unl=10 effective=10 quorum=7 pct=70.00
+PASS quorum.table.n10
+PASS quorum.table.n11
+PASS quorum.table.n12
+PASS quorum.table.n13
+PASS quorum.table.n14
+quorum unl=15 effective=15 quorum=11 pct=73.33
+PASS quorum.table.n15
+PASS quorum.table.n16
+PASS quorum.table.n17
+PASS quorum.table.n18
+PASS quorum.table.n19
+PASS quorum.table.n20
+quorum unl=21 effective=21 quorum=15 pct=71.43
+PASS quorum.table.n21
+PASS quorum.table.n22
+PASS quorum.table.n23
+PASS quorum.table.n24
+PASS quorum.table.n25
+PASS quorum.table.n26
+PASS quorum.table.n27
+PASS quorum.table.n28
+PASS quorum.table.n29
+quorum unl=30 effective=30 quorum=21 pct=70.00
+PASS quorum.table.n30
+PASS quorum.table.n31
+PASS quorum.table.n32
+PASS quorum.table.n33
+PASS quorum.table.n34
+PASS quorum.table.n35
+PASS quorum.table.n36
+PASS quorum.table.n37
+PASS quorum.table.n38
+PASS quorum.table.n39
+PASS quorum.table.n40
+PASS quorum.table.n41
+PASS quorum.table.n42
+PASS quorum.table.n43
+PASS quorum.table.n44
+PASS quorum.table.n45
+PASS quorum.table.n46
+PASS quorum.table.n47
+PASS quorum.table.n48
+PASS quorum.table.n49
+quorum unl=50 effective=50 quorum=34 pct=68.00
+PASS quorum.table.n50
+PASS quorum.table.n51
+PASS quorum.table.n52
+PASS quorum.table.n53
+PASS quorum.table.n54
+PASS quorum.table.n55
+PASS quorum.table.n56
+PASS quorum.table.n57
+PASS quorum.table.n58
+PASS quorum.table.n59
+PASS quorum.table.n60
+PASS quorum.table.n61
+PASS quorum.table.n62
+PASS quorum.table.n63
+PASS quorum.table.n64
+PASS quorum.table.n65
+PASS quorum.table.n66
+quorum unl=67 effective=67 quorum=45 pct=67.16
+PASS quorum.table.n67
+PASS quorum.table.n68
+PASS quorum.table.n69
+PASS quorum.table.n70
+PASS quorum.table.n71
+PASS quorum.table.n72
+PASS quorum.table.n73
+PASS quorum.table.n74
+PASS quorum.table.n75
+PASS quorum.table.n76
+PASS quorum.table.n77
+PASS quorum.table.n78
+PASS quorum.table.n79
+PASS quorum.table.n80
+PASS quorum.table.n81
+PASS quorum.table.n82
+PASS quorum.table.n83
+PASS quorum.table.n84
+PASS quorum.table.n85
+PASS quorum.table.n86
+PASS quorum.table.n87
+PASS quorum.table.n88
+PASS quorum.table.n89
+PASS quorum.table.n90
+PASS quorum.table.n91
+PASS quorum.table.n92
+PASS quorum.table.n93
+PASS quorum.table.n94
+PASS quorum.table.n95
+PASS quorum.table.n96
+PASS quorum.table.n97
+PASS quorum.table.n98
+PASS quorum.table.n99
+quorum unl=100 effective=100 quorum=67 pct=67.00
+PASS quorum.table.n100
+PASS quorum.n2-unanimity
+PASS quorum.n3-unanimity ceil(3*0.67f)=3
+PASS quorum.n100
+quorum unl=100 effective=100 quorum=67 floor60=61
+PASS quorum.floor.unl100.eff100
+quorum unl=100 effective=90 quorum=61 floor60=61
+PASS quorum.floor.unl100.eff90
+quorum unl=100 effective=80 quorum=61 floor60=61
+PASS quorum.floor.unl100.eff80
+quorum unl=100 effective=70 quorum=61 floor60=61
+PASS quorum.floor.unl100.eff70
+quorum unl=100 effective=50 quorum=61 floor60=61
+PASS quorum.floor.unl100.eff50
+quorum unl=100 effective=10 quorum=61 floor60=61
+PASS quorum.floor.unl100.eff10
+quorum unl=30 effective=15 quorum=18 floor60=18
+PASS quorum.floor.unl30.eff15
+quorum unl=21 effective=10 quorum=13 floor60=13
+PASS quorum.floor.unl21.eff10
+PASS quorum.floor-dominates-eff50 float32-ceil-overshoot
+PASS quorum.eff0-floor-holds float32-ceil-overshoot
+PASS hold.got-majority-day0
+PASS hold.day13-not-enabled
+PASS hold.day14-enabled
+PASS hold.enable-oneway
+PASS hold.lost-day13
+PASS hold.restart-day14
+PASS hold.restart-needs-full-14
+PASS veto.blocks-got-majority
+PASS veto.unveto-restores
+PASS veto.during-hold-blocks-enable
+PASS veto.no-majority-no-timer
+PASS fee.burn.0
+PASS fee.burn.1
+PASS fee.burn.10
+PASS fee.burn.12
+PASS fee.burn.1000
+PASS fee.burn.1000000
+PASS fee.burn.1000000000000
+PASS fee.open-ledger-no-destroy
+PASS fee.zero-no-destroy
+PASS fee.negative-rejected
+PASS fee.cumulative-burn destroyed=12000 no-recipient
+UNTESTABLE live-network.amendment-activation no node binary was run; source-model only
+UNTESTABLE live-network.validation-quorum no node binary was run; source-model only
+UNTESTABLE live-network.fee-burn-ledger no node binary was run; source-model only
+SUMMARY pass=169 fail=0 untestable=3
